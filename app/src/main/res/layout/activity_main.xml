@@ -22,7 +22,7 @@
             <ImageView
                 android:layout_width="48dp"
                 android:layout_height="48dp"
-                android:src="@drawable/ic_pine_tree"
+                android:src="@drawable/pineconepic"
                 android:contentDescription="Logo" />
             <TextView
                 android:layout_width="0dp"

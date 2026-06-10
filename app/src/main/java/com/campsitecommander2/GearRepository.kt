@@ -1,5 +1,5 @@
 package com.campsitecommander2
-/**
+/*
  * GearRepository
  *
  * Acts as the single source of truth for all camping-gear data.
