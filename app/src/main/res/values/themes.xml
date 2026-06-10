@@ -1,15 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- res/values/strings.xml -->
+<!-- res/values/themes.xml -->
 <resources>
-    <string name="app_name">Campsite Commander</string>
-    <string name="tagline">Your adventure, perfectly packed.</string>
-    <string name="btn_add_gear"> Add Gear</string>
-    <string name="btn_view_list"> View Gear List</string>
-    <string name="btn_back_to_base">🏕 Back to Base</string>
-    <string name="btn_tip"> Random Packing Tip</string>
-    <string name="label_total_items">Total items packed:</string>
-    <string name="label_gear_entries">Gear entries:</string>
-    <string name="label_packed_count">Checked off:</string>
-    <string name="label_pack_progress">Pack progress:</string>
-    <string name="content_desc_logo">Campsite Commander logo — pine tree icon</string>
+
+    <!-- Main dark-mode / nature theme -->
+    <style name="Theme.CampsiteCommander2"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/leaf_green</item>
+        <item name="colorPrimaryVariant">@color/moss_green</item>
+        <item name="colorOnPrimary">@color/forest_dark</item>
+        <item name="colorSecondary">@color/ember_orange</item>
+        <item name="colorOnSecondary">@color/forest_dark</item>
+        <item name="android:windowBackground">@color/forest_dark</item>
+        <item name="android:statusBarColor">@color/forest_dark</item>
+        <item name="android:navigationBarColor">@color/forest_dark</item>
+    </style>
+
+    <!-- Full-screen splash (no action bar, no system chrome) -->
+    <style name="Theme.CampsiteCommander2.Splash"
+        parent="Theme.CampsiteCommander2">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <!-- Alert dialog style matching the dark theme -->
+    <style name="CampDialog"
+        parent="Theme.MaterialComponents.DayNight.Dialog.Alert">
+        <item name="colorPrimary">@color/leaf_green</item>
+        <item name="android:background">@color/bark_brown</item>
+        <item name="android:textColor">@color/sand_light</item>
+        <item name="colorAccent">@color/leaf_green</item>
+    </style>
+
 </resources>

@@ -5,7 +5,7 @@ import android.os.Handler
 import android.os.Looper
 import android.view.animation.AnimationUtils
 import androidx.appcompat.app.AppCompatActivity
-import com.campsitecommander.databinding.ActivitySplashBinding
+import com.campsitecommander2.databinding.ActivitySplashBinding
 class SplashActivity : AppCompatActivity() {
     // Handler to post a delayed action (transition after 3 seconds)
     private val splashHandler = Handler(Looper.getMainLooper())
