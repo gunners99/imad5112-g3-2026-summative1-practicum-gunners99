@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- activity_splash.xml — Splash / loading screen -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/forest_dark"
+    android:padding="32dp">
+    <!-- Pine-tree / campsite logo (vector drawable) -->
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:src="@drawable/ic_pine_tree"
+        android:contentDescription="Campsite Commander logo"
+        android:layout_marginBottom="24dp" />
+    <!-- App title -->
+    <TextView
+        android:id="@+id/tvAppTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Campsite Commander"
+        android:textColor="@color/leaf_green"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:fontFamily="@font/montserrat_bold"
+        android:layout_marginBottom="12dp" />
+    <!-- Tagline -->
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your adventure, perfectly packed."
+        android:textColor="@color/mist_grey"
+        android:textSize="15sp"
+        android:fontFamily="@font/montserrat_regular"
+        android:layout_marginBottom="48dp" />
+    <!-- Loading indicator -->
+    <ProgressBar
+        android:id="@+id/progressLoading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminateTint="@color/leaf_green"
+        style="?android:attr/progressBarStyle" />
+</LinearLayout>

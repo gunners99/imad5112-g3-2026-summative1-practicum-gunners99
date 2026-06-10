@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/badge_serial.xml — Rounded badge for item serial numbers -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FF8F00" /> <!-- ember_orange -->
+    <corners android:radius="4dp" />
+</shape>

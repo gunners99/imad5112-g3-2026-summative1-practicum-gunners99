@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- activity_detail.xml — Detailed Gear List screen -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/forest_dark">
+    <!-- Toolbar / Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/forest_mid"
+        android:padding="12dp">
+        <ImageView
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/ic_pine_tree"
+            android:contentDescription="Logo" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Gear Checklist"
+            android:textColor="@color/leaf_green"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginStart="10dp" />
+    </LinearLayout>
+    <!-- Category filter spinner -->
+    <Spinner
+        android:id="@+id/spinnerCategory"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@color/forest_mid"
+        android:layout_margin="10dp"
+        android:spinnerMode="dropdown" />
+    <!-- Summary bar -->
+    <TextView
+        android:id="@+id/tvDetailSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total qty: — | Checked: —"
+        android:textColor="@color/mist_grey"
+        android:textSize="13sp"
+        android:padding="10dp"
+        android:background="@color/bark_brown" />
+    <!-- Gear list RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvGearList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+    <!-- "Back to Base" navigation button -->
+    <Button
+        android:id="@+id/btnBackToBase"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🏕 Back to Base"
+        android:textColor="@color/forest_dark"
+        android:backgroundTint="@color/leaf_green"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_margin="12dp" />
+</LinearLayout>

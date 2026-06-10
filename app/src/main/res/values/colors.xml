@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/colors.xml — Nature-themed dark palette -->
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Primary dark backgrounds -->
+    <color name="forest_dark">#121A10</color> <!-- near-black forest floor -->
+    <color name="forest_mid">#1E2D1A</color> <!-- dark pine shade -->
+    <color name="bark_brown">#2C211A</color> <!-- dark bark card background -->
+    <!-- Accent greens -->
+    <color name="leaf_green">#4CAF50</color> <!-- bright leaf accent -->
+    <color name="moss_green">#2E7D32</color> <!-- deeper moss -->
+    <color name="fern_green">#388E3C</color> <!-- mid fern green -->
+    <!-- Text / neutral -->
+    <color name="sand_light">#E8DCC8</color> <!-- warm off-white text -->
+    <color name="mist_grey">#9E9E9E</color> <!-- subdued secondary text -->
+    <color name="ember_orange">#FF8F00</color> <!-- warning / badge accent -->
+    <!-- System overrides -->
+    <color name="colorPrimary">@color/leaf_green</color>
+    <color name="colorPrimaryDark">@color/forest_dark</color>
+    <color name="colorAccent">@color/ember_orange</color>
 </resources>

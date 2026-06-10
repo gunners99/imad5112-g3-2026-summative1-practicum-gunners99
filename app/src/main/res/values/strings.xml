@@ -1,3 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/strings.xml -->
 <resources>
-    <string name="app_name">CampsiteCommander2</string>
+    <string name="app_name">Campsite Commander</string>
+    <string name="tagline">Your adventure, perfectly packed.</string>
+    <string name="btn_add_gear"> Add Gear</string>
+    <string name="btn_view_list"> View Gear List</string>
+    <string name="btn_back_to_base">🏕 Back to Base</string>
+    <string name="btn_tip"> Random Packing Tip</string>
+    <string name="label_total_items">Total items packed:</string>
+    <string name="label_gear_entries">Gear entries:</string>
+    <string name="label_packed_count">Checked off:</string>
+    <string name="label_pack_progress">Pack progress:</string>
+    <string name="content_desc_logo">Campsite Commander logo — pine tree icon</string>
 </resources>
